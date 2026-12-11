@@ -78,10 +78,10 @@ extend-ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin", "call-datetime-today"]
-"examples/jw_meshtools.py" = ["invalid-function-name", "invalid-argument-name", "non-lowercase-variable-in-function"]
-"examples/jw_mesh_examples.ipynb" = ["invalid-function-name", "invalid-argument-name", "non-lowercase-variable-in-function", "mixed-case-variable-in-global-scope"]
+"test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec", "call-datetime-today"]
+"examples/jw_meshtools.py" = ["non-lowercase-function-name", "non-lowercase-parameter-name", "non-lowercase-variable-in-function"]
+"examples/jw_mesh_examples.ipynb" = ["non-lowercase-function-name", "non-lowercase-parameter-name", "non-lowercase-variable-in-function", "mixed-case-variable-in-global-scope"]
 
 [tool.ruff.lint.flake8-quotes]
 inline-quotes = "double"

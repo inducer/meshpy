@@ -1700,7 +1700,7 @@ def AddMultipleCurves(*allC):
         for i in range(4, N, 2):
             p, v = AddCurves(p, v, allC[i], allC[i + 1])
             indi[j] = indi[j - 1] + len(allC[i])
-            j += 1  # ruff:ignore[enumerate-for-loop]
+            j += 1  # ruff:ignore[manual-loop-counter]
 
     return p, v, indi
 
