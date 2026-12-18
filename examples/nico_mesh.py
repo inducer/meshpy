@@ -25,7 +25,7 @@ def main():
 
     mesh = triangle.build(info, refinement_func=needs_refinement)
 
-    with open("nico.neu", "w") as f:
+    with open("nico.neu", "w", encoding="utf-8") as f:
         mesh.write_neu(f)
     triangle.write_gnuplot_mesh("triangles.dat", mesh)
 

@@ -35,7 +35,7 @@ def main():
     mesh.save_elements("torus_mesh")
     mesh.save_nodes("torus_mesh")
 
-    with open("torus.neu", "w") as f:
+    with open("torus.neu", "w", encoding="utf-8") as f:
         mesh.write_neu(f, {1: ("pec", 0)})
 
 

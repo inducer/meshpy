@@ -21,7 +21,7 @@ def main():
     mesh = build(mesh_info, max_volume=0.01)
     mesh.write_vtk("cylinder.vtk")
 
-    with open("cylinder.neu", "w") as f:
+    with open("cylinder.neu", "w", encoding="utf-8") as f:
         mesh.write_neu(
             f,
             {

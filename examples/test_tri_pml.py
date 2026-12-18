@@ -35,7 +35,7 @@ def main():
 
     triangle.write_gnuplot_mesh("triangles.dat", mesh)
 
-    with open("tri_pml.enu", "w") as f:
+    with open("tri_pml.enu", "w", encoding="utf-8") as f:
         mesh.write_neu(f)
 
 

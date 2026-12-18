@@ -223,7 +223,7 @@ def get_naca_points(naca_digits, number_of_points=100,
 
 
 def write_points(points, filename):
-    with open(filename, "w") as file:
+    with open(filename, "w", encoding="utf-8") as file:
         for pt in points:
             print("\t".join(repr(p_comp) for p_comp in pt), file=file)
 
