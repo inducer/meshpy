@@ -42,7 +42,7 @@ def make_parser(it):
 
 
 def parse_ply(name):
-    with open(name) as inf:
+    with open(name, encoding="utf-8") as inf:
         lines = [ln.strip().lower() for ln in inf]
 
     assert lines[0] == "ply"

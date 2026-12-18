@@ -223,7 +223,7 @@ def refine(input_p, verbose=False, refinement_func=None,  quality_meshing=True,
 
 
 def write_gnuplot_mesh(filename, out_p, facets=False):
-    with open(filename, "w") as gp_file:
+    with open(filename, "w", encoding="utf-8") as gp_file:
         segments = out_p.facets if facets else out_p.elements
 
         for points in segments:
